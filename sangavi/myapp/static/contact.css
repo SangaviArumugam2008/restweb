@@ -1,0 +1,53 @@
+body {
+    background-color: #f5eddf;
+    color: #392619;
+    font-family: Arial;
+    margin: 0;
+}
+
+header {
+    background-color: #3b261b;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+nav a {
+    color: #f5eddf;
+    text-decoration: none;
+    margin: 15px;
+}
+
+nav a:hover {
+    color: orange;
+}
+
+h2 {
+    text-align: center;
+    color: #845126;
+    font-size: 35px;
+}
+
+.contact {
+    background-color: white;
+    width: 60%;
+    margin: 30px auto;
+    padding: 30px;
+    text-align: center;
+    border-radius: 10px;
+}
+
+.contact h3 {
+    color: #845126;
+}
+
+.contact p {
+    font-size: 18px;
+}
+
+footer {
+    background-color: #3b261b;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}

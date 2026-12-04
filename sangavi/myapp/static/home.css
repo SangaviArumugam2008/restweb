@@ -1,0 +1,48 @@
+body {
+    background-color: #f5eddf;
+    color: #392619;
+    font-family: Arial;
+    margin: 0;
+}
+
+header {
+    background-color: #3b261b;
+    color: white;
+    padding: 20px;
+    text-align: center;  
+    letter-spacing: 3px;
+    text-shadow: 2px 2px 4px black;
+
+}
+
+nav a {
+    color: #f5eddf;
+    text-decoration: none;
+    margin: 15px;
+}
+
+nav a:hover {
+    color: orange;
+}
+
+.home {
+    text-align: center;
+    padding: 60px;
+}
+
+.home h2 {
+    color: #845126;
+    font-size: 35px;
+}
+
+.home p {
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+footer {
+    background-color: #3b261b;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
